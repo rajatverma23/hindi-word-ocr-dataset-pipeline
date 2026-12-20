@@ -1,4 +1,4 @@
-# Hindi word-level OCR data pipeline (ICPR)
+# Hindi word-level OCR data pipeline
 
 Scripts for building a word-level OCR dataset of Hindi text from scanned books on the
 [Internet Archive](https://archive.org). The pipeline downloads books, cuts out single pages,
