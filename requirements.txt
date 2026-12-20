@@ -1,0 +1,5 @@
+# Core dependencies: steps 1-4 and 6 (step 7 and step 5 need their own files, see README)
+internetarchive>=5.0
+PyMuPDF>=1.24.3
+pdf2image>=1.16
+Pillow>=10.2

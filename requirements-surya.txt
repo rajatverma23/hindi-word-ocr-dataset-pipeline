@@ -1,0 +1,5 @@
+# Step 7 (surya OCR). Use a separate virtual environment (PyTorch).
+# The script uses the surya.model.detection.segformer module, which was removed
+# in surya-ocr 0.4.13+, so the version is capped.
+-r requirements.txt
+surya-ocr>=0.4.0,<0.4.13

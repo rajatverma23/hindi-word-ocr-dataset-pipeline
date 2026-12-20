@@ -1,0 +1,4 @@
+# Step 5 (docTR with the TensorFlow backend). Use a separate virtual environment,
+# Python 3.9-3.11 (TensorFlow < 2.16 has no wheels for newer Pythons).
+-r requirements.txt
+python-doctr[tf]>=0.9,<0.12
